@@ -160,9 +160,9 @@ Through this project, I gained hands-on experience in:
 
 ## 👨‍💻 Author
 
-**Nitin**
+**Nitin Prasad**
 
-Aspiring Data Analyst | Power BI | SQL | Python | Excel
+Aspiring Data Analyst
 
 ---
 
