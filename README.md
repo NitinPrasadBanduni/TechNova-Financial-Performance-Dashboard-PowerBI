@@ -25,7 +25,7 @@ The dashboard provides insights into:
 
 > **Dashboard Screenshot**
 
-![Dashboard](Media/TechNova Financial Performance Dashboard Screenshot.png)
+![Dashboard](Media/TechNova-Financial-Performance-Dashboard-Screenshot.png)
 
 ---
 
